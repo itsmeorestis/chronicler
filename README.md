@@ -1,2 +1,2 @@
-# chronicler
+# Chronicler
 Chronicler : Discord Minutes Bot
